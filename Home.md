@@ -14,4 +14,8 @@ Sinon, on regarde le signe de f(c). Si f(a) et f(c) ont des signes opposés, cel
 
 On répète les étapes 2 à 5 jusqu'à ce que la largeur de l'intervalle (b - a) soit inférieure à la tolérance ou que le nombre maximum d'itérations soit atteint.
 
+
+![diagramme_Dichotomie](https://user-images.githubusercontent.com/38979209/232002625-eb325848-b580-439c-a10d-8e1b91547cfe.PNG)
+
+
 L'algorithme de dichotomie est simple à mettre en œuvre et garantit la convergence vers une solution si les conditions initiales sont correctes. Il peut toutefois être lent à converger par rapport à d'autres méthodes numériques, telles que la méthode de Newton ou la méthode de la sécante.
